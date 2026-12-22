@@ -4,7 +4,7 @@ Windows 网络安全排查与处置工具。**本仓库只发布编译好的可�
 
 ## 下载
 
-到 [Releases](../../releases/latest) 下载 `安全检查工具箱-v1.3.0.exe`，双击即可运行：
+到 [Releases](../../releases/latest) 下载 `SecurityCheckToolbox-v1.3.0.exe`，双击即可运行：
 
 - 单文件免安装，不需要安装包，不需要附带 ini / csv / dll
 - 默认配置已编译在 exe 内部，首次启动自动释放 `safety.ini` 与 `blacklist.csv`（目录不可写时存到 `%APPDATA%\NetTool`）
@@ -30,7 +30,7 @@ Windows 网络安全排查与处置工具。**本仓库只发布编译好的可�
 ## 校验
 
 ```
-文件：安全检查工具箱-v1.3.0.exe
+文件：SecurityCheckToolbox-v1.3.0.exe
 大小：7,470,592 字节
 SHA-256：2502172d284de1141e37425a0e3bf184c3eb88195980bb63b1e410ddcd4420c0
 ```
